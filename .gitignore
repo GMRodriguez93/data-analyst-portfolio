@@ -1,0 +1,21 @@
+# Credenciales y variables de entorno (NUNCA subir)
+.env
+*.pem
+*credentials*.json
+
+# Archivos temporales de Excel y sistema
+~$*.xlsx
+~$*.xls
+Thumbs.db
+.DS_Store
+
+# Datos crudos pesados (se documenta cómo descargarlos)
+data/raw/*.csv
+data/raw/*.parquet
+data/raw/*.zip
+
+# Entornos y caché de Python
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
